@@ -1,0 +1,23 @@
+{
+  "name": "karttatasot-backend",
+  "version": "1.0.0",
+  "description": "Backend API and static file server for the map app",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "@turf/turf": "^7.3.5",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "kd-tree-javascript": "^1.0.3",
+    "ngraph.graph": "^20.1.2",
+    "ngraph.path": "^1.6.1",
+    "node-fetch": "^3.3.2",
+    "nodemon": "^3.1.14",
+    "sqlite3": "^6.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
